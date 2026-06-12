@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "466716474344",
+    "project_id": "gocap-46fce",
+    "storage_bucket": "gocap-46fce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466716474344:android:1826cd0d090d0347c6025d",
+        "android_client_info": {
+          "package_name": "com.example.dompet_kampus_global"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeLmfqLQbZWrmlo322CA7EzoeEdM79rB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466716474344:android:801cb2139ce84ba2c6025d",
+        "android_client_info": {
+          "package_name": "com.example.gocap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeLmfqLQbZWrmlo322CA7EzoeEdM79rB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
