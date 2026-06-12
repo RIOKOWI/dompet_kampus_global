@@ -4,7 +4,8 @@ class AppConstants {
 
   // API
   // static const String baseUrl = 'http://192.168.0.7:8080'; // Android emulator → localhost
-  static const String baseUrl = 'http://192.168.100.7:8080'; // wifi rumah
+  // static const String baseUrl = 'http://192.168.100.7:8080'; // wifi rumah
+  static const String baseUrl = 'http://10.236.63.167:8080'; // hostspot
   static const String apiVersion = '/v1';
   static const int connectTimeout = 30;
   static const int receiveTimeout = 30;
