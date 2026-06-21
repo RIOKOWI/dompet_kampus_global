@@ -23,7 +23,10 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        return ios;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for ios - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -43,23 +46,6 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAeLmfqLQbZWrmlo322CA7EzoeEdM79rB4',
-    appId: '1:466716474344:android:1826cd0d090d0347c6025d',
-    messagingSenderId: '466716474344',
-    projectId: 'gocap-46fce',
-    storageBucket: 'gocap-46fce.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA46uBUvmVQKsSL7HIXZG58MD9jXQCFX7c',
-    appId: '1:948878883710:ios:5363ad2b9fbe06b2a0512f',
-    messagingSenderId: '948878883710',
-    projectId: 'fir-emoney-e9256',
-    storageBucket: 'fir-emoney-e9256.firebasestorage.app',
-    iosBundleId: 'com.kampus.dompetKampusGlobal',
-  );
-
   static const FirebaseOptions web = FirebaseOptions(
     apiKey: 'AIzaSyAi3l2tnVlXdo6xO3l_kUf_OK63ujQA-fg',
     appId: '1:466716474344:web:1976840d2f88c0d5c6025d',
@@ -68,6 +54,14 @@ class DefaultFirebaseOptions {
     authDomain: 'gocap-46fce.firebaseapp.com',
     storageBucket: 'gocap-46fce.firebasestorage.app',
     measurementId: 'G-Q5MKZSGWDD',
+  );
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyAeLmfqLQbZWrmlo322CA7EzoeEdM79rB4',
+    appId: '1:466716474344:android:1826cd0d090d0347c6025d',
+    messagingSenderId: '466716474344',
+    projectId: 'gocap-46fce',
+    storageBucket: 'gocap-46fce.firebasestorage.app',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
@@ -79,5 +73,4 @@ class DefaultFirebaseOptions {
     storageBucket: 'gocap-46fce.firebasestorage.app',
     measurementId: 'G-WYMC088820',
   );
-
 }
